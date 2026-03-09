@@ -1,0 +1,13 @@
+sample_id,group,lipid,value
+S01,Control,PC_34_1,1200
+S02,Control,PC_34_1,1350
+S03,Control,PC_34_1,1280
+S04,Treatment,PC_34_1,2100
+S05,Treatment,PC_34_1,1950
+S06,Treatment,PC_34_1,2200
+S01,Control,TG_50_2,800
+S02,Control,TG_50_2,760
+S03,Control,TG_50_2,820
+S04,Treatment,TG_50_2,1500
+S05,Treatment,TG_50_2,1400
+S06,Treatment,TG_50_2,1600
